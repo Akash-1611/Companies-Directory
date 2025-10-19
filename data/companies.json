@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "name": "TechNova Solutions",
+    "location": "Bangalore",
+    "industry": "Software",
+    "employees": 220
+  },
+  {
+    "id": 2,
+    "name": "GreenLeaf Energy",
+    "location": "Hyderabad",
+    "industry": "Renewable Energy",
+    "employees": 180
+  },
+  {
+    "id": 3,
+    "name": "UrbanHive Designs",
+    "location": "Mumbai",
+    "industry": "Architecture",
+    "employees": 95
+  },
+  {
+    "id": 4,
+    "name": "CloudNine Systems",
+    "location": "Pune",
+    "industry": "Cloud Computing",
+    "employees": 340
+  },
+  {
+    "id": 5,
+    "name": "FinTech Innovations",
+    "location": "Mumbai",
+    "industry": "Finance",
+    "employees": 450
+  },
+  {
+    "id": 6,
+    "name": "HealthCare Plus",
+    "location": "Chennai",
+    "industry": "Healthcare",
+    "employees": 280
+  },
+  {
+    "id": 7,
+    "name": "EduTech Masters",
+    "location": "Delhi",
+    "industry": "Education",
+    "employees": 150
+  },
+  {
+    "id": 8,
+    "name": "ShopSmart Solutions",
+    "location": "Bangalore",
+    "industry": "E-commerce",
+    "employees": 380
+  },
+  {
+    "id": 9,
+    "name": "DataMind Analytics",
+    "location": "Hyderabad",
+    "industry": "Software",
+    "employees": 195
+  },
+  {
+    "id": 10,
+    "name": "SolarWave Technologies",
+    "location": "Pune",
+    "industry": "Renewable Energy",
+    "employees": 125
+  },
+  {
+    "id": 11,
+    "name": "ModernSpaces Architects",
+    "location": "Delhi",
+    "industry": "Architecture",
+    "employees": 75
+  },
+  {
+    "id": 12,
+    "name": "CloudFirst Technologies",
+    "location": "Chennai",
+    "industry": "Cloud Computing",
+    "employees": 290
+  },
+  {
+    "id": 13,
+    "name": "CryptoSecure Finance",
+    "location": "Bangalore",
+    "industry": "Finance",
+    "employees": 165
+  },
+  {
+    "id": 14,
+    "name": "MedTech Innovations",
+    "location": "Mumbai",
+    "industry": "Healthcare",
+    "employees": 320
+  },
+  {
+    "id": 15,
+    "name": "LearnSphere Academy",
+    "location": "Hyderabad",
+    "industry": "Education",
+    "employees": 110
+  },
+  {
+    "id": 16,
+    "name": "MarketPlace Pro",
+    "location": "Pune",
+    "industry": "E-commerce",
+    "employees": 425
+  },
+  {
+    "id": 17,
+    "name": "CodeCraft Studios",
+    "location": "Chennai",
+    "industry": "Software",
+    "employees": 85
+  },
+  {
+    "id": 18,
+    "name": "WindPower Dynamics",
+    "location": "Delhi",
+    "industry": "Renewable Energy",
+    "employees": 200
+  }
+]
